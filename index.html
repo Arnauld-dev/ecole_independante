@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <section class="menu">
+        <div class="logo">
+            <img src="" alt="">
+        </div>
+        <div class="onglets">
+            <a href="#index">Accueil</a>
+            <a href="#about">A propos</a>
+            <a href="#contact">Contact</a>
+            <a href="#sections">Sections</a>
+            <a href="#admissions">Admissions</a>
+        </div>
+    </section>
+    <section class="hero" id="index">
+        <div class="hero-content">
+            <h1>Bienvenue à l'École Indépendante</h1>
+            <p>Une éducation de qualité pour l'avenir de vos enfants</p>
+            <a href="#" class="btn"></a>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="about-content">
+            <h1>A propos de nous</h1>
+            <p>Nous sommes une école indépendante qui offre une éducation de qualité à vos enfants</p>
+        </div>
+    </section>
+    <section class="galerie">
+        <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+        <div class="slider-container">
+            <img class="slide" src="assets/images/ecole.jpg" alt="École">
+            <img class="slide" src="assets/images/ecole_indépendante.jpg" alt="École Indépendante">
+            <img class="slide" src="https://via.placeholder.com/600x400?text=Image+3" alt="Placeholder 3">
+            <img class="slide" src="https://via.placeholder.com/600x400?text=Image+4" alt="Placeholder 4">
+            <img class="slide" src="https://via.placeholder.com/600x400?text=Image+5" alt="Placeholder 5">
+            <img class="slide" src="https://via.placeholder.com/600x400?text=Image+6" alt="Placeholder 6">
+        </div>
+        <button class="next" onclick="changeSlide(1)">&#10095;</button>
+    </section>
+
+
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes à votre disposition pour répondre à vos questions</p>
+        </div>
+    </section>
+    <section class="sections" id="sections">
+        <div class="sections-content">
+            <h1>Nos sections</h1>
+            <p>Nous offrons une éducation de qualité à vos enfants</p>
+        </div>
+    </section>
+    <section class="admissions" id="admissions">
+        <div class="admissions-content">
+            <h1>Nos admissions</h1>
+            <p>Nous offrons une éducation de qualité à vos enfants</p>
+        </div>
+    </section>
+
+
+    <!--section javascript-->
+    <script>
+        let slideIndex = 0;
+        showSlides(slideIndex);
+
+        function changeSlide(n) {
+            showSlides(slideIndex += n);
+        }
+
+        function showSlides(n) {
+            let slides = document.getElementsByClassName("slide");
+            if (n >= slides.length) { slideIndex = 0 }
+            if (n < 0) { slideIndex = slides.length - 1 }
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slides[slideIndex].style.display = "block";
+        }
+    </script>
+
+
+</body>
+
+</html>
